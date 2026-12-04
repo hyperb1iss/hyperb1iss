@@ -31,7 +31,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
     <td width="50%" valign="top">
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One CLI, one graph, every AI tool you use sharing memory. Cross-agent persistent memory for coding assistants, with a knowledge graph, task coordination, and source-preserving provenance. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.5.2<!-- /v:sibyl --> · MCP + CLI</sub>
+      <sub>Python · <!-- v:sibyl -->v1.5.3<!-- /v:sibyl --> · MCP + CLI</sub>
     </td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
-- **[sibyl v1.5.2](https://github.com/hyperb1iss/sibyl/releases/tag/v1.5.2)** · Dec 3 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
+- **[sibyl v1.5.3](https://github.com/hyperb1iss/sibyl/releases/tag/v1.5.3)** · Dec 3 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
 - **[hypercolor-hass v0.8.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.8.0)** · Nov 26 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
 - **[hypercolor v0.10.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.10.0)** · Nov 26 · Epic RGB lighting orchestration for Linux, Windows, and macOS
 - **[unifly v0.15.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.15.0)** · Nov 16 · Elegant UniFi network management CLI & TUI - for humans and agents
