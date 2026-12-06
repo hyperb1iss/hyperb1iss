@@ -87,6 +87,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[silkcircuit-theme v2.0.0](https://github.com/hyperb1iss/silkcircuit-theme/releases/tag/v2.0.0)** · Dec 6 · SilkCircuit: A Neon Dream for Home Assistant
 - **[sibyl v1.5.5](https://github.com/hyperb1iss/sibyl/releases/tag/v1.5.5)** · Dec 5 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
 - **[hypercolor-hass v0.8.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.8.0)** · Nov 26 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
 - **[hypercolor v0.10.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.10.0)** · Nov 26 · Epic RGB lighting orchestration for Linux, Windows, and macOS
@@ -94,7 +95,6 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 - **[hyperskills v3.13.4](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.4)** · Nov 16 · My collection of agent skills for a variety of tasks
 - **[blocksd v0.8.0](https://github.com/hyperb1iss/blocksd/releases/tag/v0.8.0)** · Nov 14 · OSS support for ROLI Blocks devices :: topology, keepalive, LED control
 - **[signalrgb-homeassistant v1.2.0](https://github.com/hyperb1iss/signalrgb-homeassistant/releases/tag/v1.2.0)** · Oct 27 · Transform your smart home lighting with the power of SignalRGB, now integrated…
-- **[hyper-light-card v1.2.1](https://github.com/hyperb1iss/hyper-light-card/releases/tag/v1.2.1)** · Oct 27 · A dazzling custom card for controlling RGB orchestrators (Hypercolor, SignalRGB)…
 <!-- releases ends -->
 
 <sub>Refreshed every six hours from GitHub releases. Everything older is on the <a href="https://github.com/hyperb1iss?tab=repositories&sort=pushed">repositories tab</a>.</sub>
