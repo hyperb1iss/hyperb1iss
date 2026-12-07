@@ -87,7 +87,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
-- **[hypercolor-hass v0.9.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.9.0)** · Dec 6 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
+- **[hypercolor-hass v0.9.1](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.9.1)** · Dec 6 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
 - **[silkcircuit-theme v2.0.0](https://github.com/hyperb1iss/silkcircuit-theme/releases/tag/v2.0.0)** · Dec 6 · SilkCircuit: A Neon Dream for Home Assistant
 - **[sibyl v1.5.5](https://github.com/hyperb1iss/sibyl/releases/tag/v1.5.5)** · Dec 5 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
 - **[hypercolor v0.10.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.10.0)** · Nov 26 · Epic RGB lighting orchestration for Linux, Windows, and macOS
