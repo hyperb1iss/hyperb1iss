@@ -87,8 +87,8 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[hypercolor-hass v0.11.1](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.11.1)** · Dec 21 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
 - **[unifly v0.16.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.16.0)** · Dec 20 · Elegant UniFi network management CLI & TUI - for humans and agents
-- **[hypercolor-hass v0.11.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.11.0)** · Dec 15 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
 - **[hypercolor v0.11.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.11.0)** · Dec 14 · Epic RGB lighting orchestration for Linux, Windows, and macOS
 - **[sibyl v1.6.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.6.0)** · Dec 12 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
 - **[prezzer v0.3.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.3.0)** · Dec 7 · Build cinematic, interactive presentations with Bun, React, and one-file offline…
