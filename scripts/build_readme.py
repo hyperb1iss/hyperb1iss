@@ -6,7 +6,8 @@
 
 Two kinds of marker are maintained:
 
-    <!-- releases starts -->  ...  <!-- releases ends -->
+    <!-- releases starts -->  ...  <!-- releases ends -->   (newest releases,
+        each with the opening line of its own release notes)
     <!-- v:<repo> -->  ...  <!-- /v:<repo> -->   (latest release tag, per card)
 
 Everything outside the markers is hand-written and never touched. Run with
@@ -27,7 +28,7 @@ from pathlib import Path
 OWNER = "hyperb1iss"
 README = Path(__file__).resolve().parent.parent / "README.md"
 RELEASE_COUNT = 8
-MAX_DESC = 84
+MAX_NEWS = 160
 ENDPOINT = "https://api.github.com/graphql"
 
 QUERY = """
@@ -42,7 +43,7 @@ query($cursor: String) {
         description
         isArchived
         releases(first: 5, orderBy: {field: CREATED_AT, direction: DESC}) {
-          nodes { name tagName url publishedAt isDraft isPrerelease }
+          nodes { tagName url publishedAt isDraft description }
         }
       }
     }
@@ -96,7 +97,7 @@ def replace_block(text: str, name: str, content: str) -> str:
     )
     if not pattern.search(text):
         sys.exit(f"README is missing the <!-- {name} --> markers")
-    return pattern.sub(rf"\g<1>{content}\g<3>", text, count=1)
+    return pattern.sub(lambda m: m[1] + content + m[3], text, count=1)
 
 
 def fill_versions(text: str, latest: dict[str, dict]) -> str:
@@ -119,14 +120,33 @@ def fmt_date(iso: str) -> str:
     return when.strftime(fmt)
 
 
-def clean_description(raw: str | None) -> str:
-    """Trim a repo description to one feed-friendly clause with no markdown."""
-    desc = (raw or "").strip()
-    desc = re.sub(r"^[^\w]+", "", desc)  # leading emoji
-    desc = desc.rstrip(".!")
-    if len(desc) > MAX_DESC:
-        desc = desc[:MAX_DESC].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-    return re.sub(r"([\[\]*_`])", r"\\\1", desc)
+def plain(markdown: str) -> str:
+    """Flatten inline markdown to text that is safe inside a README list item."""
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", markdown)
+    text = re.sub(r"\*\*|`", "", text)
+    text = re.sub(r"\s*[\u2013\u2014]\s+", ", ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return re.sub(r"([\\\[\]*_<>])", r"\\\1", text)
+
+
+def headline(notes: str | None) -> str:
+    """Return the opening sentences of the release notes that fit on the page."""
+    for block in re.split(r"\n\s*\n", (notes or "").replace("\r\n", "\n")):
+        block = block.strip()
+        if not block or re.match(r"#|!\[|<|\*\*[^*]+(?::\*\*|\*\*:)|\|", block):
+            continue
+        if re.match(r"[-*] ", block):
+            block = re.split(r"\n[-*] ", block[2:])[0]
+        sentences = re.split(r"(?<=[\w)][.!?])\s+", plain(block))
+        if len(sentences[0]) > MAX_NEWS:
+            return re.split(r"[,;:]?\s+\S*$", sentences[0][:MAX_NEWS])[0] + "…"
+        line = sentences[0]
+        for sentence in sentences[1:]:
+            if len(line) + 1 + len(sentence) > MAX_NEWS:
+                break
+            line += " " + sentence
+        return line
+    return ""
 
 
 def main() -> None:
@@ -144,11 +164,12 @@ def main() -> None:
 
     lines = []
     for published, repo, rel in releases[:RELEASE_COUNT]:
-        desc = clean_description(repo["description"])
+        about = re.sub(r"^\W+", "", repo["description"] or "")  # leading emoji
+        news = headline(rel["description"]) or plain(about)
         label = f"{repo['name']} {rel['tagName']}"
         line = f"- **[{label}]({rel['url']})** · {fmt_date(published)}"
-        if desc:
-            line += f" · {desc}"
+        if news:
+            line += f" · {news}"
         lines.append(line)
     block = "\n" + "\n".join(lines) + "\n"
 
