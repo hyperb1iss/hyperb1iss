@@ -1,131 +1,180 @@
-"""Generate assets/hero.svg for the hyperb1iss profile.
+# /// script
+# requires-python = ">=3.12"
+# dependencies = []
+# ///
+"""Generate the profile hero: a year of contributions as an LED wall.
 
-Pure SVG: CSS keyframes only (so prefers-reduced-motion gates every
-animation), subset JetBrains Mono embedded as base64 woff2, no scripts,
-no external resources. GitHub serves README SVGs as <img>, and this is
-exactly the feature set that survives there.
+One gradient sweeps across the whole canvas, and a mask decides what it lights:
+the wordmark at full brightness, and one LED per day at a brightness set by that
+day's contribution count. Today is the blinking cursor, so the picture only
+changes once a day.
+
+The counts come from the public calendar GitHub shows under the README, not from
+GraphQL, whose totals depend on what the calling token is allowed to see.
+
+GitHub serves README SVGs as <img>: CSS animation and embedded fonts work,
+scripts and external resources do not. Run with `uv run scripts/gen_hero.py`.
 """
 
+from __future__ import annotations
+
+import re
+import sys
+import urllib.request
 from base64 import b64encode
+from datetime import date, timedelta
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent.parent
-OUT = HERE / "assets" / "hero.svg"
-
-bold = b64encode((HERE / "assets/fonts/jetbrains-mono-bold.subset.woff2").read_bytes()).decode()
-regular = b64encode((HERE / "assets/fonts/jetbrains-mono-regular.subset.woff2").read_bytes()).decode()
+OWNER = "hyperb1iss"
+ASSETS = Path(__file__).resolve().parent.parent / "assets"
+CALENDAR = f"https://github.com/users/{OWNER}/contributions"
 
 # SilkCircuit Neon
-BG = "#0a0612"
-MAGENTA = "#e135ff"
-CYAN = "#80ffea"
+BG = "#0a0812"
+UNLIT = "#1a162a"
+PURPLE = "#e135ff"
 CORAL = "#ff6ac1"
-YELLOW = "#f1fa8c"
-MUTED = "#9d7fd1"
+CYAN = "#80ffea"
+INDIGO = "#7a4dff"
+TEXT = "#f8f8f2"
+MUTED = "#a99fd0"
 
-W, H = 1200, 320
+CELL, PITCH = 18, 22
 
-# Circuit traces on the right half. Orthogonal runs with 45-degree jogs,
-# the classic PCB look. Each has a pulse that travels along it.
-TRACES = [
-    ("M 720 62 H 860 L 900 102 H 1040 L 1080 142 H 1200", CYAN, 0.0, 7.0),
-    ("M 760 120 H 930 L 970 160 H 1130 L 1170 200 H 1200", MAGENTA, 1.8, 8.5),
-    ("M 700 250 H 820 L 860 210 H 990 L 1030 250 H 1200", CORAL, 3.1, 6.5),
-    ("M 1200 30 H 1110 L 1070 70 H 960 L 920 30 H 840", MAGENTA, 0.9, 9.0),
-    ("M 1200 290 H 1090 L 1050 250 H 900", CYAN, 4.2, 7.5),
-]
 
-# Solder pads / vias at trace joints.
-PADS = [
-    (860, 62, CYAN), (1040, 102, CYAN), (930, 120, MAGENTA), (1130, 160, MAGENTA),
-    (820, 250, CORAL), (990, 210, CORAL), (1110, 30, MAGENTA), (960, 70, MAGENTA),
-    (840, 30, MAGENTA), (1090, 290, CYAN), (900, 250, CYAN), (720, 62, CYAN),
-    (760, 120, MAGENTA), (700, 250, CORAL),
-]
-
-trace_svg = []
-for i, (d, color, delay, dur) in enumerate(TRACES):
-    trace_svg.append(
-        f'<path d="{d}" class="trace" stroke="{color}"/>'
-        f'<path d="{d}" class="pulse" stroke="{color}" '
-        f'style="animation-delay:{delay}s;animation-duration:{dur}s"/>'
+def fetch_days() -> dict[date, int]:
+    req = urllib.request.Request(
+        CALENDAR,
+        headers={"X-Requested-With": "XMLHttpRequest", "User-Agent": f"{OWNER}-profile-builder"},
     )
-pad_svg = []
-for i, (x, y, color) in enumerate(PADS):
-    pad_svg.append(
-        f'<circle cx="{x}" cy="{y}" r="4" fill="{BG}" stroke="{color}" stroke-width="2" '
-        f'class="pad" style="animation-delay:{(i * 0.37) % 3:.2f}s"/>'
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        html = resp.read().decode()
+
+    dates = {}
+    for cell in re.findall(r"<td\b[^>]*\bdata-date=[^>]*>", html):
+        day = re.search(r'data-date="([\d-]+)"', cell)
+        ref = re.search(r'\bid="([\w-]+)"', cell)
+        if day and ref:
+            dates[ref[1]] = date.fromisoformat(day[1])
+
+    days = {}
+    for ref, count in re.findall(r'<tool-tip\b[^>]*\bfor="([\w-]+)"[^>]*>\s*([\d,]+|No) contribution', html):
+        if ref in dates:
+            days[dates[ref]] = 0 if count == "No" else int(count.replace(",", ""))
+
+    if len(days) < 360:
+        sys.exit(f"parsed {len(days)} days from {CALENDAR}; the calendar markup has changed")
+    return days
+
+
+def font_face(weight: int, name: str) -> str:
+    data = b64encode((ASSETS / f"fonts/jetbrains-mono-{name}.subset.woff2").read_bytes()).decode()
+    return (
+        f'@font-face{{font-family:"JBM";font-weight:{weight};'
+        f'src:url(data:font/woff2;base64,{data}) format("woff2")}}'
     )
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="title desc">
+
+def wall(days: dict[date, int], weeks: int, x0: int, y0: int) -> tuple[str, str, str]:
+    """Return the unlit panel, the mask that lights it, and today's cursor."""
+    today = max(days)
+    sunday = today - timedelta(days=(today.weekday() + 1) % 7)
+    start = sunday - timedelta(weeks=weeks - 1)
+    busy = sorted(days.values())[int(len(days) * 0.95)] or 1
+
+    lit, cursor = [], ""
+    for i in range(weeks * 7):
+        day = start + timedelta(days=i)
+        x, y = x0 + i // 7 * PITCH, y0 + i % 7 * PITCH
+        if day == today:
+            cursor = f'<rect class="cursor" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3"/>'
+        elif count := days.get(day, 0):
+            level = 0.4 + 0.6 * min(1, count / busy) ** 0.6
+            lit.append(f'<use href="#led" x="{x}" y="{y}" opacity="{level:.2f}"/>')
+
+    panel = (
+        f'<rect x="{x0}" y="{y0}" width="{weeks * PITCH}" height="{7 * PITCH}" fill="url(#panel)"/>'
+    )
+    return panel, "".join(lit), cursor
+
+
+def render(days: dict[date, int], *, width: int, weeks: int, size: int, lines: list[str], text: int, note: str = "") -> str:
+    margin = (width - (weeks * PITCH - (PITCH - CELL))) // 2
+    base = margin + round(size * 0.86)
+    leading = round(text * 1.45)
+    first = base + round(text * 2.1)
+    top = first + leading * (len(lines) - 1) + round(text * 1.5)
+    height = top + 7 * PITCH - (PITCH - CELL) + margin
+    panel, lit, cursor = wall(days, weeks, margin, top)
+    tagline = "".join(
+        f'<text class="tag" x="{margin}" y="{first + i * leading}">{line}</text>'
+        for i, line in enumerate(lines)
+    )
+    # Coral and cyan are near-complements and turn grey where they meet, so the
+    # loop always travels between them through purple and indigo.
+    loop = [PURPLE, CORAL, PURPLE, INDIGO, CYAN, INDIGO, PURPLE]
+    stops = "".join(
+        f'<stop offset="{i / (len(loop) - 1):.3f}" stop-color="{c}"/>' for i, c in enumerate(loop)
+    )
+    span = 1200
+    caption = (
+        f'<text class="note" x="{width - margin}" y="{first}">{note}</text>' if note else ""
+    )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-labelledby="title desc">
 <title id="title">hyperb1iss</title>
-<desc id="desc">Stefanie Jane, creative technologist and open-source maker. RGB engines, agent memory, terminal UIs, SilkCircuit.</desc>
+<desc id="desc">Stefanie Jane, creative technologist and open-source maker. The wall of lights is a year of GitHub contributions, one light per day.</desc>
 <defs>
 <style>
-@font-face{{font-family:"JBM";font-weight:700;src:url(data:font/woff2;base64,{bold}) format("woff2")}}
-@font-face{{font-family:"JBM";font-weight:400;src:url(data:font/woff2;base64,{regular}) format("woff2")}}
-.mono{{font-family:"JBM","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
-.wm{{font-weight:700;font-size:96px;letter-spacing:-3px}}
-.tag{{font-weight:400;font-size:19px;letter-spacing:5px;fill:{CYAN}}}
-.sub{{font-weight:400;font-size:15px;letter-spacing:2.5px;fill:{MUTED}}}
-.prompt{{font-weight:400;font-size:19px;fill:{MAGENTA}}}
-.trace{{fill:none;stroke-width:1.5;opacity:.22;stroke-linecap:round;stroke-linejoin:round}}
-.pulse{{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:56 900;stroke-dashoffset:956;opacity:0}}
-.pad{{opacity:.45}}
-.cursor{{fill:{CYAN}}}
-.blob{{mix-blend-mode:screen}}
+{font_face(700, "bold")}
+{font_face(400, "regular")}
+text{{font-family:"JBM","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
+.name{{font-weight:700;font-size:{size}px;letter-spacing:{-size * 0.035:.1f}px}}
+.tag{{font-size:{text}px;fill:{TEXT}}}
+.note{{font-size:19px;fill:{MUTED};text-anchor:end}}
+.cursor{{fill:{TEXT}}}
 @media (prefers-reduced-motion:no-preference){{
-  .sweep{{animation:sweep 9s linear infinite}}
-  .pulse{{animation-name:pulse;animation-timing-function:linear;animation-iteration-count:infinite;opacity:.9}}
-  .pad{{animation:pad 3s ease-in-out infinite}}
-  .cursor{{animation:blink 1.1s steps(2,start) infinite}}
-  .blob-a{{animation:drift-a 18s ease-in-out infinite alternate}}
-  .blob-b{{animation:drift-b 23s ease-in-out infinite alternate}}
-  .glow{{animation:breathe 4s ease-in-out infinite}}
+  .sweep{{animation:sweep 14s linear infinite}}
+  .wave{{animation:sweep 8s linear infinite}}
+  .cursor{{animation:blink 1.1s steps(2,jump-none) infinite}}
 }}
-@keyframes sweep{{to{{transform:translateX({W}px)}}}}
-@keyframes pulse{{from{{stroke-dashoffset:956}}to{{stroke-dashoffset:0}}}}
-@keyframes pad{{0%,100%{{opacity:.35}}50%{{opacity:1}}}}
-@keyframes blink{{to{{opacity:0}}}}
-@keyframes breathe{{0%,100%{{opacity:.7}}50%{{opacity:1}}}}
-@keyframes drift-a{{to{{transform:translate(120px,40px)}}}}
-@keyframes drift-b{{to{{transform:translate(-90px,-50px)}}}}
+@keyframes sweep{{to{{transform:translateX({span}px)}}}}
+@keyframes blink{{to{{opacity:.15}}}}
 </style>
-<linearGradient id="neon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{W}" y2="0" spreadMethod="repeat">
-  <stop offset="0" stop-color="{MAGENTA}"/>
-  <stop offset=".3" stop-color="{CORAL}"/>
-  <stop offset=".55" stop-color="{CYAN}"/>
-  <stop offset=".8" stop-color="{YELLOW}"/>
-  <stop offset="1" stop-color="{MAGENTA}"/>
+<linearGradient id="silk" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{span * 0.9:.0f}" y2="{span * 0.3:.0f}" spreadMethod="repeat">
+{stops}
 </linearGradient>
-<radialGradient id="blobA"><stop offset="0" stop-color="{MAGENTA}" stop-opacity=".32"/><stop offset="1" stop-color="{MAGENTA}" stop-opacity="0"/></radialGradient>
-<radialGradient id="blobB"><stop offset="0" stop-color="{CYAN}" stop-opacity=".4"/><stop offset="1" stop-color="{CYAN}" stop-opacity="0"/></radialGradient>
-<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="{MAGENTA}"/><stop offset=".5" stop-color="{CORAL}"/><stop offset="1" stop-color="{CYAN}"/></linearGradient>
-<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".035"/></pattern>
-<filter id="glowf" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<filter id="softf" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
-<clipPath id="wm"><text class="mono wm" x="76" y="176">hyperb1iss</text></clipPath>
+<linearGradient id="veil" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{span * 0.45:.0f}" y2="{span * -0.15:.0f}" spreadMethod="repeat"><stop offset="0" stop-color="{BG}" stop-opacity=".2"/><stop offset=".55" stop-color="{BG}" stop-opacity=".2"/><stop offset=".8" stop-color="{BG}" stop-opacity="0"/><stop offset="1" stop-color="{BG}" stop-opacity=".2"/></linearGradient>
+<rect id="led" width="{CELL}" height="{CELL}" rx="3" fill="#fff"/>
+<pattern id="panel" x="{margin}" y="{top}" width="{PITCH}" height="{PITCH}" patternUnits="userSpaceOnUse"><rect width="{CELL}" height="{CELL}" rx="3" fill="{UNLIT}"/></pattern>
+<mask id="lights" maskUnits="userSpaceOnUse" x="0" y="0" width="{width}" height="{height}"><text class="name" x="{margin - round(size * 0.06)}" y="{base}" fill="#fff">hyperb1iss</text>{lit}</mask>
 </defs>
-
-<rect width="{W}" height="{H}" fill="{BG}"/>
-<g class="blob"><circle class="blob-a" cx="120" cy="20" r="340" fill="url(#blobA)"/><circle class="blob-b" cx="1000" cy="300" r="300" fill="url(#blobB)"/></g>
-<rect width="{W}" height="{H}" fill="url(#scan)"/>
-
-<g>{"".join(trace_svg)}</g>
-<g>{"".join(pad_svg)}</g>
-
-<g class="glow" filter="url(#glowf)"><g clip-path="url(#wm)"><rect class="sweep" x="-{W}" y="0" width="{W * 3}" height="{H}" fill="url(#neon)"/></g></g>
-<g filter="url(#softf)" opacity=".8"><g clip-path="url(#wm)"><rect class="sweep" x="-{W}" y="0" width="{W * 3}" height="{H}" fill="url(#neon)"/></g></g>
-<g clip-path="url(#wm)"><rect class="sweep" x="-{W}" y="0" width="{W * 3}" height="{H}" fill="url(#neon)"/></g>
-<rect class="cursor" x="662" y="102" width="30" height="76" rx="2"/>
-
-<text class="mono prompt" x="78" y="226">$</text>
-<text class="mono tag" x="104" y="226">creative technologist · open-source maker</text>
-<text class="mono sub" x="80" y="266">rgb engines · agent memory · terminal uis · silkcircuit</text>
-
-<rect x="0" y="{H - 3}" width="{W}" height="3" fill="url(#edge)"/>
+<rect width="{width}" height="{height}" fill="{BG}"/>
+{panel}
+<g mask="url(#lights)"><rect class="sweep" x="{-span * 2}" width="{width + span * 3}" height="{height}" fill="url(#silk)"/><rect class="wave" x="{-span * 2}" y="{top}" width="{width + span * 3}" height="{height - top}" fill="url(#veil)"/></g>
+{cursor}
+{tagline}{caption}
 </svg>
 '''
 
-OUT.write_text(svg)
-print(f"wrote {OUT} ({OUT.stat().st_size / 1024:.1f} KB)")
+
+def main() -> None:
+    days = fetch_days()
+    heroes = {
+        "hero.svg": render(
+            days, width=1200, weeks=53, size=132, text=27,
+            lines=["creative technologist · open-source maker"],
+            note="one light per day · today blinking",
+        ),
+        "hero-narrow.svg": render(
+            days, width=600, weeks=26, size=98, text=27,
+            lines=["creative technologist", "open-source maker"],
+        ),
+    }
+    for name, svg in heroes.items():
+        (ASSETS / name).write_text(svg)
+        print(f"wrote assets/{name} ({len(svg) / 1024:.1f} KB)")
+
+
+if __name__ == "__main__":
+    main()
