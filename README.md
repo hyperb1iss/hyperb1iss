@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hyperbliss.tech"><img src="assets/hero.svg" alt="hyperb1iss: creative technologist, open-source maker" width="100%"></a>
+  <a href="https://hyperbliss.tech"><picture><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="hyperb1iss: creative technologist, open-source maker, above a wall of lights showing a year of GitHub contributions" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -14,72 +14,88 @@ Hi! I'm **Stefanie Jane**, a creative tech person in Seattle! Professionally I'm
 
 nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), a little revolution, which lives on as [LineageOS](https://lineageos.org/). 
 
-<p align="center">
-  <a href="https://committers.top/united_states"><img src="assets/committers-top.png" alt="committers.top ranking of the most active GitHub users in the United States, with hyperb1iss in the top twenty" width="640"></a><br>
-  <sub>Among the most active GitHub users in the US, per <a href="https://committers.top/united_states">committers.top</a></sub>
-</p>
-
 ## 🔮 P R O J E C T S
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor Studio: a neon sunset effect with device outlines placed over it" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
-      <p>Open-source RGB lighting engine for Linux, Windows, and macOS. Effects are web pages, rendered by an embedded Servo browser, composited on the GPU by SparkleFlinger, and sampled onto every LED you own, every frame.</p>
+      <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
       <sub>Rust · <!-- v:hypercolor -->v0.12.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl's hexagonal mark, blooming into a graph of violet and cyan light" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
-      <p>One CLI, one graph, every AI tool you use sharing memory. Cross-agent persistent memory for coding assistants, with a knowledge graph, task coordination, and source-preserving provenance. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.6.0<!-- /v:sibyl --> · MCP + CLI</sub>
+      <p>One memory for all your coding agents. Claude Code, Codex, Cursor, and the agents you build share a knowledge graph, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
+      <sub>Python · <!-- v:sibyl -->v1.6.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/hyperskills"><img src="assets/projects/hyperskills.webp" alt="hyperskills: skills for the things strong models still get wrong" width="100%"></a>
       <h3>🪄 <a href="https://github.com/hyperb1iss/hyperskills">hyperskills</a></h3>
-      <p>Focused agent skills for the things models don't already know. Double Diamond brainstorming, wave-based research, verification-driven planning and implementation, orchestration, and cross-model review, plus domain skills where model knowledge is stale: Astral Python, Tilt, TUI design. This is the workflow I run every day.</p>
-      <sub>Claude Code plugin · skills.sh</sub>
+      <p>Agent skills for the things strong models still get wrong, in Claude Code, Codex, or anything that reads SKILL.md. The evals live in the repo, ties included. This is the workflow I run every day.</p>
+      <sub><!-- v:hyperskills -->v3.13.6<!-- /v:hyperskills --> · Claude Code + Codex plugin · skills.sh</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/silkcircuit"><img src="assets/projects/silkcircuit.webp" alt="The same code in SilkCircuit's neon, vibrant, soft, glow, and dawn variants" width="100%"></a>
       <h3>⚡ <a href="https://github.com/hyperb1iss/silkcircuit">silkcircuit</a></h3>
-      <p>Electric meets elegant. One palette, one semantic system, a family of intensity variants, applied to Neovim, VS Code, terminals, Chrome, and the rest of the toolchain with WCAG AA contrast throughout. The visual identity behind everything on this page.</p>
-      <sub>Lua · Neon, Vibrant, Soft, Glow, and Dawn variants</sub>
+      <p>Electric meets elegant. One palette, from neon to dawn, across Neovim, VS Code, terminals, Chrome, and the rest of the toolchain, all held to WCAG AA contrast. The visual identity behind everything on this page.</p>
+      <sub>Lua · <!-- v:silkcircuit -->v2.3.0<!-- /v:silkcircuit --> · <a href="https://hyperb1iss.github.io/silkcircuit/">see the variants</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/unifly"><img src="assets/projects/unifly.webp" alt="unifly's terminal dashboard charting a day of network traffic" width="100%"></a>
       <h3>🌐 <a href="https://github.com/hyperb1iss/unifly">unifly</a></h3>
-      <p>UniFi network management for humans and agents. A full command set for scripting plus a live ratatui dashboard, both driven by one async engine that speaks every UniFi API.</p>
-      <sub>Rust · <!-- v:unifly -->v0.17.0<!-- /v:unifly --> · crates.io</sub>
+      <p>Your whole UniFi network from the terminal. A full command set for scripts and agents, a live dashboard for humans, and one async engine under both.</p>
+      <sub>Rust · <!-- v:unifly -->v0.17.0<!-- /v:unifly --> · <a href="https://hyperb1iss.github.io/unifly/">docs</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>✦ <a href="https://github.com/hyperb1iss/opaline">opaline</a></h3>
-      <p>Token-based theme engine for Rust. Themes are TOML resolved through a palette → token → style → gradient pipeline, with a library of built-in themes, multi-stop gradients, and backends for ratatui, egui, and more.</p>
-      <sub>Rust · <!-- v:opaline -->v0.5.1<!-- /v:opaline --> · crates.io</sub>
+      <a href="https://github.com/hyperb1iss/prezzer"><img src="assets/projects/prezzer.webp" alt="Four prezzer title slides in different themes" width="100%"></a>
+      <h3>🎭 <a href="https://github.com/hyperb1iss/prezzer">prezzer</a></h3>
+      <p>Presentations as code. A deck is a repository of real React components that builds to a single HTML file you can present offline, email, or drop on any static host. No cloud, no export pipeline.</p>
+      <sub>TypeScript · <!-- v:prezzer -->v0.4.0<!-- /v:prezzer --> · <a href="https://hyperb1iss.github.io/prezzer/">live demo</a></sub>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
-      <p>Markdown in your terminal or rendered to a publication-grade PDF, from one themed engine. A library of themes, mermaid diagrams, live theme switching, and search, all in the reader.</p>
-      <sub>Rust · terminal reader + PDF renderer</sub>
+      <p>Markdown as a gorgeous terminal reader or a publication-ready PDF, from one themed engine. Mermaid diagrams included.</p>
+      <sub>Rust · reader + PDF</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🎭 <a href="https://github.com/hyperb1iss/prezzer">prezzer</a></h3>
-      <p>Presentations as code. A deck is a repository that renders with real React components and builds to a single HTML file you can present from a file URL, attach to an email, or drop on any static host. No cloud, no export pipeline.</p>
-      <sub>TypeScript · Bun · npm</sub>
+      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
+      <p>Keeps ROLI Blocks alive without ROLI's apps: handshake, topology, LEDs, and touch. Linux and macOS, with Windows in preview.</p>
+      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
-      <p>Linux daemon for ROLI Blocks. Performs the MIDI SysEx handshake the hardware needs to stay awake, then exposes topology, LED control, and touch events. The Linux support ROLI never shipped.</p>
-      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --> · PyPI</sub>
+      <h3>✦ <a href="https://github.com/hyperb1iss/opaline">opaline</a></h3>
+      <p>Token-based theme engine for Rust. Themes are TOML, with a library built in and adapters for ratatui, egui, iced, and CSS.</p>
+      <sub>Rust · <!-- v:opaline -->v0.5.1<!-- /v:opaline --></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/hyperb1iss/dotfiles">dotfiles</a></h3>
-      <p>The dev environment I live in! Modern CLI tools, a tuned shell, and SilkCircuit wired through every prompt, pager, and editor. Polished continuously since 2013- it's the foundation every project above is built on. Linux, Mac, Windows</p>
-      <sub>Shell · since 2013</sub>
+      <p>The dev environment I live in! SilkCircuit wired through every prompt, pager, and editor, and the foundation every project here is built on.</p>
+      <sub>Shell · Linux, macOS, Windows · since 2013</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔭 <a href="https://github.com/hyperb1iss/git-iris">git-iris</a></h3>
+      <p>An agent that reads your repo before it writes your commits, reviews, changelogs, and release notes. Ships with a studio TUI.</p>
+      <sub>Rust · <!-- v:git-iris -->v2.1.0<!-- /v:git-iris --></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/hyperb1iss/droidmind">droidmind</a></h3>
+      <p>Hands your AI assistant an Android device: logs, apps, files, shell, and UI control, all over MCP.</p>
+      <sub>Python · <!-- v:droidmind -->v0.4.0<!-- /v:droidmind --></sub>
     </td>
   </tr>
 </table>
@@ -87,23 +103,19 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
-- **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · Agent skills for the things strong models still get wrong. For Claude Code, Codex…
-- **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A token-based theme engine for Rust TUI applications
-- **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
-- **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Epic RGB lighting orchestration for Linux, Windows, and macOS
-- **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · Electric meets elegant. A vibrant cyberpunk color system for Neovim, VS Code…
-- **[prezzer v0.4.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.4.0)** · Dec 22 · Build cinematic, interactive presentations with Bun, React, and one-file offline…
-- **[unifly v0.17.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.17.0)** · Dec 22 · UniFi network management CLI and TUI for humans and agents
-- **[sibyl v1.6.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.6.0)** · Dec 12 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
+- **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
+- **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A follow-up fix to 0.5.0's theme refresh.
+- **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · One action can now light a whole room: Hypercolor zones, ordinary lamps, dimmers and switched plugs. Preview it first, then undo it by name or on a timer.
+- **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Hypercolor now plays video. Add an MP4 to a zone and it plays on your lights, using the decoder your system already has.
+- **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · This one is about being able to see everything. Selections and diffs are readable in all five variants, indent guides show up, and glow mode works on Dawn.
+- **[prezzer v0.4.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.4.0)** · Dec 22 · Prezzer used to have one look. Now it has eight, plus ready-made slide layouts, so a new deck starts out looking designed.
+- **[unifly v0.17.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.17.0)** · Dec 22 · This release adds dry-run previews for ACL and firewall policy writes, reference scans for zones and traffic lists, and a non-blocking update check.
+- **[sibyl v1.6.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.6.0)** · Dec 12 · This release adds two durable primitives to Sibyl's memory graph: continuity subjects that let agents track why a piece of work still needs attention, and…
 <!-- releases ends -->
 
 <sub>Refreshed every six hours from GitHub releases. Everything older is on the <a href="https://github.com/hyperb1iss?tab=repositories&sort=pushed">repositories tab</a>.</sub>
 
 ## 🗺️ E V E R Y T H I N G
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
 
 **RGB, lighting, and smart home**
 
@@ -126,13 +138,8 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 - **[context-engineering-demo](https://github.com/hyperb1iss/context-engineering-demo)** · a talk on context engineering, built by context engineering
 - **[hyperbliss.tech](https://github.com/hyperb1iss/hyperbliss.tech)** · the website, nerd city
 
-</td>
-    <td width="50%" valign="top">
-
 **Agents, MCP, and skills**
 
-- **[droidmind](https://github.com/hyperb1iss/droidmind)** · control and debug Android devices from any MCP client
-- **[git-iris](https://github.com/hyperb1iss/git-iris)** · AI git workflow: commits, changelogs, reviews, studio TUI
 - **[vigil](https://github.com/hyperb1iss/vigil)** · agents that watch your PRs, fix feedback, rebase, and reply
 - **[hyperdroid-skill](https://github.com/hyperb1iss/hyperdroid-skill)** · Android from ADB to custom ROMs, as an agent skill
 - **[moonrepo-skill](https://github.com/hyperb1iss/moonrepo-skill)** · moon and proto for polyglot monorepos, as an agent skill
@@ -147,10 +154,6 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 - **[CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod)** · the custom Android distribution that ran on tens of millions of devices, now [LineageOS](https://lineageos.org/)
 - **[vncflinger](https://github.com/hyperb1iss/vncflinger)** · system-level VNC server for Android
 - **[fake-backlight](https://github.com/hyperb1iss/fake-backlight)** · automatic backlight control through xbacklight or xrandr
-
-</td>
-  </tr>
-</table>
 
 ## 💜 L O V E
 

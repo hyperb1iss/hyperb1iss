@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/build_readme.py
+      - scripts/*.py
       - .github/workflows/build-readme.yml
 
 permissions:
@@ -21,24 +21,30 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
 
       - name: Rewrite generated blocks
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run scripts/build_readme.py
 
+      - name: Redraw the hero
+        run: uv run scripts/gen_hero.py
+
+      # Runs even if the hero step fails, so a calendar markup change turns the
+      # job red without holding back the release feed.
       - name: Commit if changed
+        if: ${{ !cancelled() }}
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md assets; then
             echo "nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/hero.svg assets/hero-narrow.svg
           git commit -m "chore(readme): refresh releases and stats" \
-            -m "Automated rewrite of the generated blocks from GitHub data."
+            -m "Automated rewrite of the generated blocks and hero from GitHub data."
           git push
