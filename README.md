@@ -64,14 +64,14 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔭 <a href="https://github.com/hyperb1iss/git-iris">git-iris</a></h3>
-      <p>An agent that reads your repo before it writes your commits, reviews, changelogs, and release notes. Ships with a studio TUI.</p>
-      <sub>Rust · <!-- v:git-iris -->v2.1.0<!-- /v:git-iris --></sub>
+      <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
+      <p>Markdown as a gorgeous terminal reader or a publication-ready PDF, from one themed engine. Mermaid diagrams included.</p>
+      <sub>Rust · reader + PDF</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/hyperb1iss/droidmind">droidmind</a></h3>
-      <p>Hands your AI assistant an Android device: logs, apps, files, shell, and UI control, all over MCP.</p>
-      <sub>Python · <!-- v:droidmind -->v0.4.0<!-- /v:droidmind --></sub>
+      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
+      <p>Keeps ROLI Blocks alive without ROLI's apps: handshake, topology, LEDs, and touch. Linux and macOS, with Windows in preview.</p>
+      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --></sub>
     </td>
   </tr>
   <tr>
@@ -81,21 +81,21 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <sub>Rust · <!-- v:opaline -->v0.5.1<!-- /v:opaline --></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
-      <p>Markdown as a gorgeous terminal reader or a publication-ready PDF, from one themed engine. Mermaid diagrams included.</p>
-      <sub>Rust · reader + PDF</sub>
+      <h3>🛠️ <a href="https://github.com/hyperb1iss/dotfiles">dotfiles</a></h3>
+      <p>The dev environment I live in! SilkCircuit wired through every prompt, pager, and editor, and the foundation every project here is built on.</p>
+      <sub>Shell · Linux, macOS, Windows · since 2013</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
-      <p>Keeps ROLI Blocks alive without ROLI's apps: handshake, topology, LEDs, and touch. Linux and macOS, with Windows in preview.</p>
-      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --></sub>
+      <h3>🔭 <a href="https://github.com/hyperb1iss/git-iris">git-iris</a></h3>
+      <p>An agent that reads your repo before it writes your commits, reviews, changelogs, and release notes. Ships with a studio TUI.</p>
+      <sub>Rust · <!-- v:git-iris -->v2.1.0<!-- /v:git-iris --></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ <a href="https://github.com/hyperb1iss/dotfiles">dotfiles</a></h3>
-      <p>The dev environment I live in! SilkCircuit wired through every prompt, pager, and editor, and the foundation every project above is built on.</p>
-      <sub>Shell · Linux, macOS, Windows · since 2013</sub>
+      <h3>🤖 <a href="https://github.com/hyperb1iss/droidmind">droidmind</a></h3>
+      <p>Hands your AI assistant an Android device: logs, apps, files, shell, and UI control, all over MCP.</p>
+      <sub>Python · <!-- v:droidmind -->v0.4.0<!-- /v:droidmind --></sub>
     </td>
   </tr>
 </table>
