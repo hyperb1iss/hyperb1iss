@@ -19,13 +19,13 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor Studio: a neon sunset effect with device outlines placed over it" width="100%"></a>
+      <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="The Hypercolor app: a library of effects beside a live preview and its color controls" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
       <sub>Rust · <!-- v:hypercolor -->v0.12.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl's hexagonal mark, blooming into a graph of violet and cyan light" width="100%"></a>
+      <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl. One CLI. One graph. Every AI tool you use, sharing memory." width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One memory for all your coding agents. Claude Code, Codex, Cursor, and the agents you build share a knowledge graph, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
       <sub>Python · <!-- v:sibyl -->v1.6.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
