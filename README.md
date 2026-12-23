@@ -26,7 +26,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
     <td width="50%" valign="top">
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>Open-source RGB lighting engine for Linux, Windows, and macOS. Effects are web pages, rendered by an embedded Servo browser, composited on the GPU by SparkleFlinger, and sampled onto every LED you own, every frame.</p>
-      <sub>Rust · <!-- v:hypercolor -->v0.11.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
+      <sub>Rust · <!-- v:hypercolor -->v0.12.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
@@ -55,7 +55,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
     <td width="50%" valign="top">
       <h3>✦ <a href="https://github.com/hyperb1iss/opaline">opaline</a></h3>
       <p>Token-based theme engine for Rust. Themes are TOML resolved through a palette → token → style → gradient pipeline, with a library of built-in themes, multi-stop gradients, and backends for ratatui, egui, and more.</p>
-      <sub>Rust · <!-- v:opaline -->v0.4.2<!-- /v:opaline --> · crates.io</sub>
+      <sub>Rust · <!-- v:opaline -->v0.5.1<!-- /v:opaline --> · crates.io</sub>
     </td>
   </tr>
   <tr>
@@ -87,14 +87,14 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · Agent skills for the things strong models still get wrong. For Claude Code, Codex…
+- **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A token-based theme engine for Rust TUI applications
+- **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
+- **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Epic RGB lighting orchestration for Linux, Windows, and macOS
 - **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · Electric meets elegant. A vibrant cyberpunk color system for Neovim, VS Code…
 - **[prezzer v0.4.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.4.0)** · Dec 22 · Build cinematic, interactive presentations with Bun, React, and one-file offline…
 - **[unifly v0.17.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.17.0)** · Dec 22 · UniFi network management CLI and TUI for humans and agents
-- **[hyperskills v3.13.5](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.5)** · Dec 21 · My collection of agent skills for a variety of tasks
-- **[hypercolor-hass v0.11.1](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.11.1)** · Dec 21 · Hypercolor RGB lighting orchestration as a first-class Home Assistant hub
-- **[hypercolor v0.11.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.11.0)** · Dec 14 · Epic RGB lighting orchestration for Linux, Windows, and macOS
 - **[sibyl v1.6.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.6.0)** · Dec 12 · Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by…
-- **[silkcircuit-theme v2.0.0](https://github.com/hyperb1iss/silkcircuit-theme/releases/tag/v2.0.0)** · Dec 6 · SilkCircuit: A Neon Dream for Home Assistant
 <!-- releases ends -->
 
 <sub>Refreshed every six hours from GitHub releases. Everything older is on the <a href="https://github.com/hyperb1iss?tab=repositories&sort=pushed">repositories tab</a>.</sub>
