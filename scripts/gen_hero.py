@@ -37,7 +37,6 @@ CORAL = "#ff6ac1"
 CYAN = "#80ffea"
 INDIGO = "#7a4dff"
 TEXT = "#f8f8f2"
-MUTED = "#a99fd0"
 
 CELL, PITCH = 18, 22
 
@@ -98,7 +97,7 @@ def wall(days: dict[date, int], weeks: int, x0: int, y0: int) -> tuple[str, str,
     return panel, "".join(lit), cursor
 
 
-def render(days: dict[date, int], *, width: int, weeks: int, size: int, lines: list[str], text: int, note: str = "") -> str:
+def render(days: dict[date, int], *, width: int, weeks: int, size: int, lines: list[str], text: int) -> str:
     margin = (width - (weeks * PITCH - (PITCH - CELL))) // 2
     base = margin + round(size * 0.86)
     leading = round(text * 1.45)
@@ -117,13 +116,10 @@ def render(days: dict[date, int], *, width: int, weeks: int, size: int, lines: l
         f'<stop offset="{i / (len(loop) - 1):.3f}" stop-color="{c}"/>' for i, c in enumerate(loop)
     )
     span = 1200
-    caption = (
-        f'<text class="note" x="{width - margin}" y="{first}">{note}</text>' if note else ""
-    )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-labelledby="title desc">
 <title id="title">hyperb1iss</title>
-<desc id="desc">Stefanie Jane, creative technologist and open-source maker. The wall of lights is a year of GitHub contributions, one light per day.</desc>
+<desc id="desc">Stefanie Jane, creative technologist and open-source maker. The wall of lights is a year of GitHub contributions.</desc>
 <defs>
 <style>
 {font_face(700, "bold")}
@@ -131,7 +127,6 @@ def render(days: dict[date, int], *, width: int, weeks: int, size: int, lines: l
 text{{font-family:"JBM","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
 .name{{font-weight:700;font-size:{size}px;letter-spacing:{-size * 0.035:.1f}px}}
 .tag{{font-size:{text}px;fill:{TEXT}}}
-.note{{font-size:19px;fill:{MUTED};text-anchor:end}}
 .cursor{{fill:{TEXT}}}
 @media (prefers-reduced-motion:no-preference){{
   .sweep{{animation:sweep 14s linear infinite}}
@@ -153,7 +148,7 @@ text{{font-family:"JBM","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Conso
 {panel}
 <g mask="url(#lights)"><rect class="sweep" x="{-span * 2}" width="{width + span * 3}" height="{height}" fill="url(#silk)"/><rect class="wave" x="{-span * 2}" y="{top}" width="{width + span * 3}" height="{height - top}" fill="url(#veil)"/></g>
 {cursor}
-{tagline}{caption}
+{tagline}
 </svg>
 '''
 
@@ -164,7 +159,6 @@ def main() -> None:
         "hero.svg": render(
             days, width=1200, weeks=53, size=132, text=27,
             lines=["creative technologist · open-source maker"],
-            note="one light per day · today blinking",
         ),
         "hero-narrow.svg": render(
             days, width=600, weeks=26, size=98, text=27,
