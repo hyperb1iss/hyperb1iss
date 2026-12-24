@@ -19,15 +19,15 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="The Hypercolor app: a library of effects beside a live preview and its color controls" width="100%"></a>
+      <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor: every light in the room, painted from one canvas" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
       <sub>Rust · <!-- v:hypercolor -->v0.12.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl. One CLI. One graph. Every AI tool you use, sharing memory." width="100%"></a>
+      <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
-      <p>One memory for all your coding agents. Claude Code, Codex, Cursor, and the agents you build share a knowledge graph, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
+      <p>One hivemind for your whole team's agents. Claude Code, Codex, Cursor, OpenCode, and the ones you build share memory, tasks, and messages, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
       <sub>Python · <!-- v:sibyl -->v1.7.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
@@ -47,33 +47,35 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/unifly"><img src="assets/projects/unifly.webp" alt="unifly's terminal dashboard charting a day of network traffic" width="100%"></a>
+      <a href="https://github.com/hyperb1iss/unifly"><img src="assets/projects/unifly.webp" alt="unifly: your UniFi network, at your fingertips" width="100%"></a>
       <h3>🌐 <a href="https://github.com/hyperb1iss/unifly">unifly</a></h3>
-      <p>Your whole UniFi network from the terminal. A full command set for scripts and agents, a live dashboard for humans, and one async engine under both.</p>
+      <p>Your whole UniFi network from the terminal. A full command set for scripts and agents, a live dashboard that tells humans what needs attention, and one async engine under both.</p>
       <sub>Rust · <!-- v:unifly -->v0.18.0<!-- /v:unifly --> · <a href="https://hyperb1iss.github.io/unifly/">docs</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/prezzer"><img src="assets/projects/prezzer.webp" alt="Four prezzer title slides in different themes" width="100%"></a>
+      <a href="https://github.com/hyperb1iss/prezzer"><img src="assets/projects/prezzer.webp" alt="prezzer: cinematic presentations as code" width="100%"></a>
       <h3>🎭 <a href="https://github.com/hyperb1iss/prezzer">prezzer</a></h3>
-      <p>Presentations as code. A deck is a repository of real React components that builds to a single HTML file you can present offline, email, or drop on any static host. No cloud, no export pipeline.</p>
-      <sub>TypeScript · <!-- v:prezzer -->v0.4.0<!-- /v:prezzer --> · <a href="https://hyperb1iss.github.io/prezzer/">live demo</a></sub>
+      <p>Presentations as code. A deck is a small React app that builds to a single HTML file you can present offline, email, or drop on any static host. Themes and layouts come built in, so a new deck starts out looking designed.</p>
+      <sub>TypeScript · <!-- v:prezzer -->v0.4.0<!-- /v:prezzer --> · <a href="https://hyperb1iss.github.io/prezzer/">live demo</a> · <a href="https://hyperb1iss.github.io/prezzer/gallery/">themes</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/silkprint"><img src="assets/projects/silkprint.webp" alt="silkprint: every document, beautifully, in your terminal" width="100%"></a>
+      <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
+      <p>Markdown, PDFs, books, web pages, Word files, and notebooks, all gorgeous in your terminal, with their pictures and diagrams. When you need paper, the same document becomes a typeset PDF.</p>
+      <sub>Rust · reader + PDF · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hyperb1iss/blocksd"><img src="assets/projects/blocksd.webp" alt="blocksd: keeps ROLI Blocks alive on Linux, macOS, and Windows" width="100%"></a>
+      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
+      <p>Your ROLI Blocks, without ROLI's apps. A small daemon keeps them awake, lights them, and reads every touch, and a dashboard lays them out the way they sit on your desk. Windows is in preview.</p>
+      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --> · <a href="https://hyperb1iss.github.io/blocksd/">docs</a></sub>
     </td>
   </tr>
 </table>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
-      <p>Markdown as a gorgeous terminal reader or a publication-ready PDF, from one themed engine. Mermaid diagrams included.</p>
-      <sub>Rust · reader + PDF</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎹 <a href="https://github.com/hyperb1iss/blocksd">blocksd</a></h3>
-      <p>Keeps ROLI Blocks alive without ROLI's apps: handshake, topology, LEDs, and touch. Linux and macOS, with Windows in preview.</p>
-      <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --></sub>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>✦ <a href="https://github.com/hyperb1iss/opaline">opaline</a></h3>
