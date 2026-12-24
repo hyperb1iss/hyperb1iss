@@ -28,7 +28,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl. One CLI. One graph. Every AI tool you use, sharing memory." width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One memory for all your coding agents. Claude Code, Codex, Cursor, and the agents you build share a knowledge graph, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.6.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
+      <sub>Python · <!-- v:sibyl -->v1.7.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
@@ -50,7 +50,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/unifly"><img src="assets/projects/unifly.webp" alt="unifly's terminal dashboard charting a day of network traffic" width="100%"></a>
       <h3>🌐 <a href="https://github.com/hyperb1iss/unifly">unifly</a></h3>
       <p>Your whole UniFi network from the terminal. A full command set for scripts and agents, a live dashboard for humans, and one async engine under both.</p>
-      <sub>Rust · <!-- v:unifly -->v0.17.0<!-- /v:unifly --> · <a href="https://hyperb1iss.github.io/unifly/">docs</a></sub>
+      <sub>Rust · <!-- v:unifly -->v0.18.0<!-- /v:unifly --> · <a href="https://hyperb1iss.github.io/unifly/">docs</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/prezzer"><img src="assets/projects/prezzer.webp" alt="Four prezzer title slides in different themes" width="100%"></a>
@@ -103,14 +103,14 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[sibyl v1.7.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.0)** · Dec 23 · Sibyl 1.7.0 reorients the whole product around one idea: a single hivemind for a whole team's agents.
+- **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
 - **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A follow-up fix to 0.5.0's theme refresh.
 - **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · One action can now light a whole room: Hypercolor zones, ordinary lamps, dimmers and switched plugs. Preview it first, then undo it by name or on a timer.
 - **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Hypercolor now plays video. Add an MP4 to a zone and it plays on your lights, using the decoder your system already has.
 - **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · This one is about being able to see everything. Selections and diffs are readable in all five variants, indent guides show up, and glow mode works on Dawn.
 - **[prezzer v0.4.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.4.0)** · Dec 22 · Prezzer used to have one look. Now it has eight, plus ready-made slide layouts, so a new deck starts out looking designed.
-- **[unifly v0.17.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.17.0)** · Dec 22 · This release adds dry-run previews for ACL and firewall policy writes, reference scans for zones and traffic lists, and a non-blocking update check.
-- **[sibyl v1.6.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.6.0)** · Dec 12 · This release adds two durable primitives to Sibyl's memory graph: continuity subjects that let agents track why a piece of work still needs attention, and…
 <!-- releases ends -->
 
 <sub>Refreshed every six hours from GitHub releases. Everything older is on the <a href="https://github.com/hyperb1iss?tab=repositories&sort=pushed">repositories tab</a>.</sub>
