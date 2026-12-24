@@ -33,20 +33,6 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/hyperskills"><img src="assets/projects/hyperskills.webp" alt="hyperskills: skills for the things strong models still get wrong" width="100%"></a>
-      <h3>🪄 <a href="https://github.com/hyperb1iss/hyperskills">hyperskills</a></h3>
-      <p>Agent skills for the things strong models still get wrong, in Claude Code, Codex, or anything that reads SKILL.md. The evals live in the repo, ties included. This is the workflow I run every day.</p>
-      <sub><!-- v:hyperskills -->v3.13.6<!-- /v:hyperskills --> · Claude Code + Codex plugin · skills.sh</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hyperb1iss/silkcircuit"><img src="assets/projects/silkcircuit.webp" alt="The same code in SilkCircuit's neon, vibrant, soft, glow, and dawn variants" width="100%"></a>
-      <h3>⚡ <a href="https://github.com/hyperb1iss/silkcircuit">silkcircuit</a></h3>
-      <p>Electric meets elegant. One palette, from neon to dawn, across Neovim, VS Code, terminals, Chrome, and the rest of the toolchain, all held to WCAG AA contrast. The visual identity behind everything on this page.</p>
-      <sub>Lua · <!-- v:silkcircuit -->v2.3.0<!-- /v:silkcircuit --> · <a href="https://hyperb1iss.github.io/silkcircuit/">see the variants</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/unifly"><img src="assets/projects/unifly.webp" alt="unifly: your UniFi network, at your fingertips" width="100%"></a>
       <h3>🌐 <a href="https://github.com/hyperb1iss/unifly">unifly</a></h3>
       <p>Your whole UniFi network from the terminal. A full command set for scripts and agents, a live dashboard that tells humans what needs attention, and one async engine under both.</p>
@@ -64,7 +50,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/silkprint"><img src="assets/projects/silkprint.webp" alt="silkprint: every document, beautifully, in your terminal" width="100%"></a>
       <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
       <p>Markdown, PDFs, books, web pages, Word files, and notebooks, all gorgeous in your terminal, with their pictures and diagrams. When you need paper, the same document becomes a typeset PDF.</p>
-      <sub>Rust · reader + PDF · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
+      <sub>Rust · <!-- v:silkprint -->v0.1.0<!-- /v:silkprint --> · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/blocksd"><img src="assets/projects/blocksd.webp" alt="blocksd: keeps ROLI Blocks alive on Linux, macOS, and Windows" width="100%"></a>
@@ -73,31 +59,18 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <sub>Python · <!-- v:blocksd -->v0.8.0<!-- /v:blocksd --> · <a href="https://hyperb1iss.github.io/blocksd/">docs</a></sub>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>✦ <a href="https://github.com/hyperb1iss/opaline">opaline</a></h3>
-      <p>Token-based theme engine for Rust. Themes are TOML, with a library built in and adapters for ratatui, egui, iced, and CSS.</p>
-      <sub>Rust · <!-- v:opaline -->v0.5.1<!-- /v:opaline --></sub>
+      <a href="https://github.com/hyperb1iss/hyperskills"><img src="assets/projects/hyperskills.webp" alt="hyperskills: skills for the things strong models still get wrong" width="100%"></a>
+      <h3>🪄 <a href="https://github.com/hyperb1iss/hyperskills">hyperskills</a></h3>
+      <p>Agent skills for the things strong models still get wrong, in Claude Code, Codex, or anything that reads SKILL.md. The evals live in the repo, ties included. This is the workflow I run every day.</p>
+      <sub><!-- v:hyperskills -->v3.13.6<!-- /v:hyperskills --> · Claude Code + Codex plugin · skills.sh</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ <a href="https://github.com/hyperb1iss/dotfiles">dotfiles</a></h3>
-      <p>The dev environment I live in! SilkCircuit wired through every prompt, pager, and editor, and the foundation every project here is built on.</p>
-      <sub>Shell · Linux, macOS, Windows · since 2013</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔭 <a href="https://github.com/hyperb1iss/git-iris">git-iris</a></h3>
-      <p>An agent that reads your repo before it writes your commits, reviews, changelogs, and release notes. Ships with a studio TUI.</p>
-      <sub>Rust · <!-- v:git-iris -->v2.1.0<!-- /v:git-iris --></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/hyperb1iss/droidmind">droidmind</a></h3>
-      <p>Hands your AI assistant an Android device: logs, apps, files, shell, and UI control, all over MCP.</p>
-      <sub>Python · <!-- v:droidmind -->v0.4.0<!-- /v:droidmind --></sub>
+      <a href="https://github.com/hyperb1iss/silkcircuit"><img src="assets/projects/silkcircuit.webp" alt="The same code in SilkCircuit's neon, vibrant, soft, glow, and dawn variants" width="100%"></a>
+      <h3>⚡ <a href="https://github.com/hyperb1iss/silkcircuit">silkcircuit</a></h3>
+      <p>Electric meets elegant. One palette, from neon to dawn, across Neovim, VS Code, terminals, Chrome, and the rest of the toolchain, all held to WCAG AA contrast. The visual identity behind everything on this page.</p>
+      <sub>Lua · <!-- v:silkcircuit -->v2.3.0<!-- /v:silkcircuit --> · <a href="https://hyperb1iss.github.io/silkcircuit/">see the variants</a></sub>
     </td>
   </tr>
 </table>
@@ -131,6 +104,8 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 
 **Terminal, tooling, and infrastructure**
 
+- **[opaline](https://github.com/hyperb1iss/opaline)** · token-based theme engine for Rust, with adapters for ratatui, egui, iced, and CSS
+- **[dotfiles](https://github.com/hyperb1iss/dotfiles)** · the dev environment I live in, and the foundation every project here is built on
 - **[chromacat](https://github.com/hyperb1iss/chromacat)** · terminal colorizer with gradient animation, the kitty
 - **[shared-workflows](https://github.com/hyperb1iss/shared-workflows)** · reusable GitHub Actions for the whole ecosystem
 - **[homebrew-tap](https://github.com/hyperb1iss/homebrew-tap)** · `brew tap hyperb1iss/tap` for the CLIs and the Hypercolor app
@@ -142,6 +117,8 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 
 **Agents, MCP, and skills**
 
+- **[git-iris](https://github.com/hyperb1iss/git-iris)** · reads your repo, then writes your commits, reviews, changelogs, and release notes
+- **[droidmind](https://github.com/hyperb1iss/droidmind)** · hands your AI assistant an Android device over MCP: logs, apps, files, shell, and UI
 - **[vigil](https://github.com/hyperb1iss/vigil)** · agents that watch your PRs, fix feedback, rebase, and reply
 - **[hyperdroid-skill](https://github.com/hyperb1iss/hyperdroid-skill)** · Android from ADB to custom ROMs, as an agent skill
 - **[moonrepo-skill](https://github.com/hyperb1iss/moonrepo-skill)** · moon and proto for polyglot monorepos, as an agent skill
