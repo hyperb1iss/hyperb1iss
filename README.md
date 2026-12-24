@@ -50,7 +50,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/silkprint"><img src="assets/projects/silkprint.webp" alt="silkprint: every document, beautifully, in your terminal" width="100%"></a>
       <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
       <p>Markdown, PDFs, books, web pages, Word files, and notebooks, all gorgeous in your terminal, with their pictures and diagrams. When you need paper, the same document becomes a typeset PDF.</p>
-      <sub>Rust · <!-- v:silkprint -->v0.1.0<!-- /v:silkprint --> · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
+      <sub>Rust · <!-- v:silkprint -->v0.1.1<!-- /v:silkprint --> · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/blocksd"><img src="assets/projects/blocksd.webp" alt="blocksd: keeps ROLI Blocks alive on Linux, macOS, and Windows" width="100%"></a>
@@ -78,7 +78,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
-- **[silkprint v0.1.0](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.0)** · Dec 24 · The first release. silkprint opens a document in your terminal, or makes a typeset PDF of it.
+- **[silkprint v0.1.1](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.1)** · Dec 24 · The reader shows pictures in tables, next to each other and with their captions, like the screenshots in many a README.
 - **[sibyl v1.7.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.0)** · Dec 23 · Sibyl 1.7.0 reorients the whole product around one idea: a single hivemind for a whole team's agents.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
