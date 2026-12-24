@@ -105,6 +105,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[silkprint v0.1.0](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.0)** · Dec 24 · The first release. silkprint opens a document in your terminal, or makes a typeset PDF of it.
 - **[sibyl v1.7.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.0)** · Dec 23 · Sibyl 1.7.0 reorients the whole product around one idea: a single hivemind for a whole team's agents.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
@@ -112,7 +113,6 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 - **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · One action can now light a whole room: Hypercolor zones, ordinary lamps, dimmers and switched plugs. Preview it first, then undo it by name or on a timer.
 - **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Hypercolor now plays video. Add an MP4 to a zone and it plays on your lights, using the decoder your system already has.
 - **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · This one is about being able to see everything. Selections and diffs are readable in all five variants, indent guides show up, and glow mode works on Dawn.
-- **[prezzer v0.4.0](https://github.com/hyperb1iss/prezzer/releases/tag/v0.4.0)** · Dec 22 · Prezzer used to have one look. Now it has eight, plus ready-made slide layouts, so a new deck starts out looking designed.
 <!-- releases ends -->
 
 <sub>Refreshed every six hours from GitHub releases. Everything older is on the <a href="https://github.com/hyperb1iss?tab=repositories&sort=pushed">repositories tab</a>.</sub>
