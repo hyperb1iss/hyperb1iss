@@ -28,7 +28,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One hivemind for your whole team's agents. Claude Code, Codex, Cursor, OpenCode, and the ones you build share memory, tasks, and messages, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.7.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
+      <sub>Python · <!-- v:sibyl -->v1.7.1<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
@@ -78,8 +78,8 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[sibyl v1.7.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.1)** · Dec 24 · A correctness and hardening release.
 - **[silkprint v0.1.1](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.1)** · Dec 24 · The reader shows pictures in tables, next to each other and with their captions, like the screenshots in many a README.
-- **[sibyl v1.7.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.0)** · Dec 23 · Sibyl 1.7.0 reorients the whole product around one idea: a single hivemind for a whole team's agents.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
 - **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A follow-up fix to 0.5.0's theme refresh.
