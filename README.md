@@ -22,7 +22,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor: every light in the room, painted from one canvas" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
-      <sub>Rust · <!-- v:hypercolor -->v0.12.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
+      <sub>Rust · <!-- v:hypercolor -->v0.12.1<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
@@ -50,7 +50,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/silkprint"><img src="assets/projects/silkprint.webp" alt="silkprint: every document, beautifully, in your terminal" width="100%"></a>
       <h3>💎 <a href="https://github.com/hyperb1iss/silkprint">silkprint</a></h3>
       <p>Markdown, PDFs, books, web pages, Word files, and notebooks, all gorgeous in your terminal, with their pictures and diagrams. When you need paper, the same document becomes a typeset PDF.</p>
-      <sub>Rust · <!-- v:silkprint -->v0.1.1<!-- /v:silkprint --> · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
+      <sub>Rust · <!-- v:silkprint -->v0.1.2<!-- /v:silkprint --> · <a href="https://hyperb1iss.github.io/silkprint/">see it</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/blocksd"><img src="assets/projects/blocksd.webp" alt="blocksd: keeps ROLI Blocks alive on Linux, macOS, and Windows" width="100%"></a>
@@ -78,13 +78,13 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
+- **[hypercolor v0.12.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.1)** · Dec 24 · Hypercolor 0.12.1 fixes bugs.
 - **[sibyl v1.7.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.1)** · Dec 24 · A correctness and hardening release.
-- **[silkprint v0.1.1](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.1)** · Dec 24 · The reader shows pictures in tables, next to each other and with their captions, like the screenshots in many a README.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
 - **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A follow-up fix to 0.5.0's theme refresh.
 - **[hypercolor-hass v0.12.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.12.0)** · Dec 23 · One action can now light a whole room: Hypercolor zones, ordinary lamps, dimmers and switched plugs. Preview it first, then undo it by name or on a timer.
-- **[hypercolor v0.12.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.0)** · Dec 23 · Hypercolor now plays video. Add an MP4 to a zone and it plays on your lights, using the decoder your system already has.
 - **[silkcircuit v2.3.0](https://github.com/hyperb1iss/silkcircuit/releases/tag/v2.3.0)** · Dec 22 · This one is about being able to see everything. Selections and diffs are readable in all five variants, indent guides show up, and glow mode works on Dawn.
 <!-- releases ends -->
 
