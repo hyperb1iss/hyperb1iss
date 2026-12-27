@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hyperbliss.tech"><picture><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="hyperb1iss: creative technologist, open-source maker, above a wall of lights showing a year of GitHub contributions" width="100%"></picture></a>
+  <a href="https://hyperbliss.tech"><picture><source media="(max-width: 600px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="@hyperb1iss: Stefanie Jane, creative technologist and open-source maker" width="100%"></picture></a>
 </p>
 
 <p align="center">
