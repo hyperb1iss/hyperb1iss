@@ -28,7 +28,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One hivemind for your whole team's agents. Claude Code, Codex, Cursor, OpenCode, and the ones you build share memory, tasks, and messages, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.7.1<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
+      <sub>Python · <!-- v:sibyl -->v1.7.2<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
@@ -78,9 +78,9 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[sibyl v1.7.2](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.2)** · Dec 26 · The web app now opens on what your team and its agents are doing, lane by lane.
 - **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
 - **[hypercolor v0.12.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.12.1)** · Dec 24 · Hypercolor 0.12.1 fixes bugs.
-- **[sibyl v1.7.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.7.1)** · Dec 24 · A correctness and hardening release.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
 - **[opaline v0.5.1](https://github.com/hyperb1iss/opaline/releases/tag/v0.5.1)** · Dec 23 · A follow-up fix to 0.5.0's theme refresh.
