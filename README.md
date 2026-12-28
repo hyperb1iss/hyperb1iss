@@ -22,13 +22,13 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor: every light in the room, painted from one canvas" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
-      <sub>Rust · <!-- v:hypercolor -->v0.13.0<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
+      <sub>Rust · <!-- v:hypercolor -->v0.13.1<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One hivemind for your whole team's agents. Claude Code, Codex, Cursor, OpenCode, and the ones you build share memory, tasks, and messages, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.9.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
+      <sub>Python · <!-- v:sibyl -->v1.9.1<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
@@ -78,9 +78,9 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[hypercolor v0.13.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.1)** · Dec 28 · One slow web page could stop every HTML effect until you restarted Hypercolor, and freeze all the lights on the way there.
+- **[sibyl v1.9.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.9.1)** · Dec 28 · A correctness release for self-hosted deployments.
 - **[hypercolor-hass v0.13.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.13.0)** · Dec 27 · This version works with Hypercolor 0.13, and still works with 0.12. Nothing else in the integration has changed.
-- **[hypercolor v0.13.0](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.0)** · Dec 27 · Effects now run without network access until you allow the sites they ask for, and none of them can reach your home network.
-- **[sibyl v1.9.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.9.0)** · Dec 27 · What you save is stored when the server answers, and what you fix is what agents find. A client that has only MCP now learns from the server how to use Sibyl.
 - **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23 · hyper-pr-review says what to refuse instead of teaching how to review.
