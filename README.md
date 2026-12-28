@@ -79,7 +79,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 
 <!-- releases starts -->
 - **[hypercolor v0.13.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.1)** · Dec 28 · One slow web page could stop every HTML effect until you restarted Hypercolor, and freeze all the lights on the way there.
-- **[sibyl v1.9.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.9.1)** · Dec 28 · A correctness release for self-hosted deployments.
+- **[sibyl v1.9.1](https://github.com/hyperb1iss/sibyl/releases/tag/v1.9.1)** · Dec 28 · This release repairs search and backups for Sibyl's embedded database. If you run sibyl serve, or a server that uses SIBYL\_SURREAL\_DATA\_DIR, please upgrade.
 - **[hypercolor-hass v0.13.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.13.0)** · Dec 27 · This version works with Hypercolor 0.13, and still works with 0.12. Nothing else in the integration has changed.
 - **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
 - **[unifly v0.18.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.18.0)** · Dec 23 · In this release the TUI starts showing what is wrong on a site.
