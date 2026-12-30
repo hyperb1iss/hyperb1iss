@@ -28,7 +28,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
       <h3>🔮 <a href="https://github.com/hyperb1iss/sibyl">sibyl</a></h3>
       <p>One hivemind for your whole team's agents. Claude Code, Codex, Cursor, OpenCode, and the ones you build share memory, tasks, and messages, so what one of them learns, the others know. Self-hosted and yours to keep.</p>
-      <sub>Python · <!-- v:sibyl -->v1.10.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
+      <sub>Python · <!-- v:sibyl -->v1.11.0<!-- /v:sibyl --> · <a href="https://sibyl.ist">sibyl.ist</a></sub>
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
-- **[sibyl v1.10.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.10.0)** · Dec 29 · This release restores API backups that 1.9.1 and earlier refuse, and the server now finishes corrections by itself.
+- **[sibyl v1.11.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.11.0)** · Dec 30 · Agents can now write to each other and hand over tasks with nothing but the MCP tools, a search in one project finds what is there, and a restore brings back…
 - **[hypercolor v0.13.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.1)** · Dec 28 · One slow web page could stop every HTML effect until you restarted Hypercolor, and freeze all the lights on the way there.
 - **[hypercolor-hass v0.13.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.13.0)** · Dec 27 · This version works with Hypercolor 0.13, and still works with 0.12. Nothing else in the integration has changed.
 - **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
