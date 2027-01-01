@@ -22,7 +22,7 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
       <a href="https://github.com/hyperb1iss/hypercolor"><img src="assets/projects/hypercolor.webp" alt="Hypercolor: every light in the room, painted from one canvas" width="100%"></a>
       <h3>🪩 <a href="https://github.com/hyperb1iss/hypercolor">hypercolor</a></h3>
       <p>One RGB engine for every light you own: keyboards, fans, LED strips, smart bulbs, and the little LCD on your cooler. Effects are web pages, composited on the GPU and sampled onto each LED where it really sits.</p>
-      <sub>Rust · <!-- v:hypercolor -->v0.13.1<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
+      <sub>Rust · <!-- v:hypercolor -->v0.13.2<!-- /v:hypercolor --> · <a href="https://hypercolor.lighting">hypercolor.lighting</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hyperb1iss/sibyl"><img src="assets/projects/sibyl.webp" alt="Sibyl: collective intelligence. Hexagons for Claude Code, Codex, Cursor, OpenCode, the ones you build, and your team's agents fit around the logo" width="100%"></a>
@@ -78,9 +78,9 @@ nerd credz: I created [CyanogenMod](https://en.wikipedia.org/wiki/CyanogenMod), 
 ## 📡 N E W S
 
 <!-- releases starts -->
+- **[hypercolor v0.13.2](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.2)** · Jan 1 · Hypercolor 0.13.2 lets a web viewport show dashboards on your own network, with your permission, and lets AI agents preview looks without blanking your lights.
 - **[unifly v0.19.0](https://github.com/hyperb1iss/unifly/releases/tag/v0.19.0)** · Dec 31, 2026 · This release adds CLI coverage for site controls the controller already exposed: content filtering, classic traffic rules and port forwards, WAN routes and…
 - **[sibyl v1.11.0](https://github.com/hyperb1iss/sibyl/releases/tag/v1.11.0)** · Dec 30, 2026 · Agents can now write to each other and hand over tasks with nothing but the MCP tools, a search in one project finds what is there, and a restore brings back…
-- **[hypercolor v0.13.1](https://github.com/hyperb1iss/hypercolor/releases/tag/v0.13.1)** · Dec 28, 2026 · One slow web page could stop every HTML effect until you restarted Hypercolor, and freeze all the lights on the way there.
 - **[hypercolor-hass v0.13.0](https://github.com/hyperb1iss/hypercolor-hass/releases/tag/v0.13.0)** · Dec 27, 2026 · This version works with Hypercolor 0.13, and still works with 0.12. Nothing else in the integration has changed.
 - **[silkprint v0.1.2](https://github.com/hyperb1iss/silkprint/releases/tag/v0.1.2)** · Dec 24, 2026 · On macOS, the reader works. It showed the first screen, then heard no keys and kept a processor core busy. The password prompt for PDFs had the same problem.
 - **[hyperskills v3.13.6](https://github.com/hyperb1iss/hyperskills/releases/tag/v3.13.6)** · Dec 23, 2026 · hyper-pr-review says what to refuse instead of teaching how to review.
